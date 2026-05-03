@@ -1,8 +1,8 @@
 <?php
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'quran_ayat_split');
-define('DB_USER', 'root');
-define('DB_PASSWORD', 'root');
+define('DB_NAME', 's217720_moonlit');
+define('DB_USER', 'u217720_moonlit');
+define('DB_PASSWORD', '8v8Iobk9z9FNjsqb');
 
 
 ini_set('display_errors', 1);
